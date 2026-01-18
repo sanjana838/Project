@@ -1,0 +1,4 @@
+Email                        Password
+rkmalgonde@cod.sveri.ac.in   sveri@123
+aajanrao@cod.sveri.ac.in     sveri@13
+

@@ -1,0 +1,20 @@
+{
+    "name": "prati/project",
+    "description": "My PHP Project",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Prati\\Project\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Prati",
+            "email": "Prati@example.com"
+        }
+    ],
+    "require": {
+        "spatie/pdf-to-text": "^1.54",
+        "smalot/pdfparser": "^2.11"
+    }
+}
